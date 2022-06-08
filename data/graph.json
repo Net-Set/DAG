@@ -1,0 +1,455 @@
+[
+ {
+  "NodeID": 0,
+  "DependencyID": [
+   43,
+   41
+  ]
+ },
+ {
+  "NodeID": 1,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 2,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 3,
+  "DependencyID": [
+   38,
+   44,
+   47,
+   30
+  ]
+ },
+ {
+  "NodeID": 4,
+  "DependencyID": [
+   14,
+   18,
+   43,
+   6,
+   33,
+   1
+  ]
+ },
+ {
+  "NodeID": 5,
+  "DependencyID": [
+   21,
+   47,
+   28,
+   16
+  ]
+ },
+ {
+  "NodeID": 6,
+  "DependencyID": [
+   14
+  ]
+ },
+ {
+  "NodeID": 7,
+  "DependencyID": [
+   20,
+   42,
+   33,
+   37
+  ]
+ },
+ {
+  "NodeID": 8,
+  "DependencyID": [
+   11,
+   33,
+   12,
+   22,
+   37
+  ]
+ },
+ {
+  "NodeID": 9,
+  "DependencyID": [
+   20,
+   33,
+   22,
+   47,
+   38,
+   5
+  ]
+ },
+ {
+  "NodeID": 10,
+  "DependencyID": [
+   6,
+   43,
+   2,
+   36,
+   29,
+   49
+  ]
+ },
+ {
+  "NodeID": 11,
+  "DependencyID": [
+   43,
+   37,
+   20,
+   30,
+   1,
+   18
+  ]
+ },
+ {
+  "NodeID": 12,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 13,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 14,
+  "DependencyID": [
+   1,
+   20,
+   15
+  ]
+ },
+ {
+  "NodeID": 15,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 16,
+  "DependencyID": [
+   4,
+   36,
+   1,
+   37,
+   47,
+   34,
+   43
+  ]
+ },
+ {
+  "NodeID": 17,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 18,
+  "DependencyID": [
+   14,
+   36,
+   31
+  ]
+ },
+ {
+  "NodeID": 19,
+  "DependencyID": [
+   37,
+   20,
+   16,
+   31,
+   22,
+   30,
+   6,
+   12
+  ]
+ },
+ {
+  "NodeID": 20,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 21,
+  "DependencyID": [
+   15,
+   31,
+   38,
+   20,
+   36,
+   6,
+   42
+  ]
+ },
+ {
+  "NodeID": 22,
+  "DependencyID": [
+   18,
+   21,
+   15,
+   20,
+   6,
+   14
+  ]
+ },
+ {
+  "NodeID": 23,
+  "DependencyID": [
+   40,
+   34,
+   1,
+   15,
+   19,
+   30
+  ]
+ },
+ {
+  "NodeID": 24,
+  "DependencyID": [
+   8,
+   11,
+   14,
+   45,
+   31,
+   42,
+   25,
+   21,
+   19
+  ]
+ },
+ {
+  "NodeID": 25,
+  "DependencyID": [
+   44,
+   31,
+   45,
+   36,
+   18,
+   43,
+   37,
+   4
+  ]
+ },
+ {
+  "NodeID": 26,
+  "DependencyID": [
+   39,
+   34,
+   21
+  ]
+ },
+ {
+  "NodeID": 27,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 28,
+  "DependencyID": [
+   14,
+   47,
+   25,
+   4,
+   18
+  ]
+ },
+ {
+  "NodeID": 29,
+  "DependencyID": [
+   16,
+   36,
+   2,
+   6,
+   27,
+   11,
+   14,
+   40
+  ]
+ },
+ {
+  "NodeID": 30,
+  "DependencyID": [
+   45,
+   15,
+   4,
+   44,
+   31,
+   6,
+   20,
+   37,
+   36
+  ]
+ },
+ {
+  "NodeID": 31,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 32,
+  "DependencyID": [
+   40,
+   1,
+   38,
+   17,
+   29,
+   16,
+   30
+  ]
+ },
+ {
+  "NodeID": 33,
+  "DependencyID": [
+   20,
+   43,
+   21,
+   1,
+   44,
+   14,
+   6
+  ]
+ },
+ {
+  "NodeID": 34,
+  "DependencyID": [
+   6,
+   25,
+   31,
+   42,
+   18,
+   36
+  ]
+ },
+ {
+  "NodeID": 35,
+  "DependencyID": [
+   41,
+   3,
+   14,
+   25,
+   16,
+   15,
+   1,
+   6
+  ]
+ },
+ {
+  "NodeID": 36,
+  "DependencyID": []
+ },
+ {
+  "NodeID": 37,
+  "DependencyID": [
+   4,
+   43,
+   38,
+   33
+  ]
+ },
+ {
+  "NodeID": 38,
+  "DependencyID": [
+   15,
+   1
+  ]
+ },
+ {
+  "NodeID": 39,
+  "DependencyID": [
+   42,
+   34,
+   20,
+   1,
+   11,
+   12
+  ]
+ },
+ {
+  "NodeID": 40,
+  "DependencyID": [
+   44,
+   43,
+   38,
+   49,
+   3,
+   12,
+   16,
+   11,
+   25
+  ]
+ },
+ {
+  "NodeID": 41,
+  "DependencyID": [
+   31,
+   20,
+   3
+  ]
+ },
+ {
+  "NodeID": 42,
+  "DependencyID": [
+   38,
+   15,
+   31,
+   6,
+   14,
+   20
+  ]
+ },
+ {
+  "NodeID": 43,
+  "DependencyID": [
+   6,
+   31,
+   36,
+   21,
+   15,
+   14
+  ]
+ },
+ {
+  "NodeID": 44,
+  "DependencyID": [
+   1,
+   15
+  ]
+ },
+ {
+  "NodeID": 45,
+  "DependencyID": [
+   31
+  ]
+ },
+ {
+  "NodeID": 46,
+  "DependencyID": [
+   4
+  ]
+ },
+ {
+  "NodeID": 47,
+  "DependencyID": [
+   18,
+   1,
+   14,
+   4,
+   31,
+   21,
+   45
+  ]
+ },
+ {
+  "NodeID": 48,
+  "DependencyID": [
+   30,
+   43,
+   1,
+   31,
+   49,
+   47,
+   44,
+   3,
+   33
+  ]
+ },
+ {
+  "NodeID": 49,
+  "DependencyID": [
+   4,
+   21,
+   42
+  ]
+ }
+]
