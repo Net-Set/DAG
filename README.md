@@ -10,7 +10,7 @@ You may use any language that you are familiar with, although Go, Python or SQL 
 
 You are free to use any open source libraries you want, as long as they are specified in an appropriate way for the language you are using (e.g. a Python solution should have a `requirements.txt` file or similar).
 
-Don't spend too much time on the bonus tasks (unless you think they would be fun to try or you want to learn ;) ).
+There are also some bonus tasks below. I suggest you try at least one or two of them to give us an idea of what you're interested in.
 
 ## Steps
 1. Fork this repo
@@ -24,10 +24,12 @@ For example given the simple graph `D -> C -> B -> A`, starting at node `A` the 
 
 ## Bonus tasks
 
-You don't need to do all/any of these, but we might be impressed if you do.
+You don't need to do all of these, but we might be impressed if you do.
 
-### Find downstream dependent nodes in SQL
-Implement Step 5 above using Recursive CTEs in SQL (e.g. PostgreSQL).
+### PostgreSQL
+Create a simple DB schema to represent the graph. It should be a reasonably normalised set of SQL tables.
+
+For an extra bonus, implement Step 5 above using Recursive CTEs in SQL (e.g. PostgreSQL).
 
 ### Docker
 Write a Dockerfile appropriate for the language you chose that encapsulates all your source code and installs the required language/OS dependencies.
